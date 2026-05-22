@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Regression Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <h1>📊 Regression Visualizer</h1>
+
+<!-- Model Selection -->
+<div>
+    <label>Select Model:</label>
+    <select id="model">
+        <option value="linear">Linear Regression</option>
+    </select>
+</div>
+
+<!-- CSV Upload  -->
+<div>
+    <label>Upload CSV File:</label>
+    <input type="file" id="fileInput" accept=".csv">
+</div>
+
+<!-- Prediction Input -->
+<div>
+    <label>Enter X value:</label>
+    <input type="number" id="inputX">
+    <button onclick="predict()">Predict</button>
+</div>
+
+<h3 id="result"></h3>
+
+<!-- Chart -->
+<canvas id="chart"></canvas>
+</body>
+</html>
